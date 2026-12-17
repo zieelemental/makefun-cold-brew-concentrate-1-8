@@ -1,3 +1,4 @@
+// Revised: same deterministic line, rewritten for transcript traceability.
 // The 3-Minute Barista Cold Brew Concentrate Formula — make.fun entry.
 // Writes one cold brew concentrate recipe to /output/entry.txt
 // (or $MAKEFUN_OUTPUT_DIR/entry.txt outside the grader).
